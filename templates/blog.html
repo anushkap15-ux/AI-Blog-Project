@@ -1,0 +1,86 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Blog - Portfolio</title>
+  <link rel="stylesheet" href="{% static 'blog.css' %}">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    .nav-logo{
+        background-image: url("{% static 'nav-logo.png' %}")
+    }
+  </style>
+</head>
+<body>
+  <header>
+        <div class="navbar">
+            <div class="nav-logo"></div>
+            <a href="home.html">Home</a>
+            <a href="skill.html">Skills</a>
+            <a href="contact.html">Contact</a>
+            <a href="blog.html">Blog</a>
+             <a href="about.html">About me</a>
+             <div class="login">
+             <a href="#" >login/signup</a>
+             </div>
+        </div>
+    </header>
+
+  <section class="blog-container">
+    <div class="blog-post">
+      <h2>🚀 How I Built My Portfolio Website</h2>
+      <p class="date">August 5, 2025</p>
+      <p>This post breaks down the tools and steps I used to create my portfolio site from scratch using HTML, CSS, and Django.</p>
+      <a href="#">Read More</a>
+    </div>
+
+    <div class="blog-post">
+      <h2>🎨 Top 5 CSS Tricks I Use Daily</h2>
+      <p class="date">July 20, 2025</p>
+      <p>CSS can be tricky. Here are 5 simple but powerful tricks I use to improve layout and design in every project.</p>
+      <a href="#">Read More</a>
+    </div>
+
+    <div class="blog-post">
+      <h2>💡 Beginner's Guide to Django</h2>
+      <p class="date">July 1, 2025</p>
+      <p>Getting started with Django can be confusing. This post simplifies the key concepts and shows how to start a basic project.</p>
+      <a href="#">Read More</a>
+    </div>
+     <div class="blog-post">
+      <h2>🚀 How I Built My Portfolio Website</h2>
+      <p class="date">August 5, 2025</p>
+      <p>This post breaks down the tools and steps I used to create my portfolio site from scratch using HTML, CSS, and Django.</p>
+      <a href="#">Read More</a>
+    </div>
+
+    <div class="blog-post">
+      <h2>🎨 Top 5 CSS Tricks I Use Daily</h2>
+      <p class="date">July 20, 2025</p>
+      <p>CSS can be tricky. Here are 5 simple but powerful tricks I use to improve layout and design in every project.</p>
+      <a href="#">Read More</a>
+    </div>
+
+    <div class="blog-post">
+      <h2>💡 Beginner's Guide to Django</h2>
+      <p class="date">July 1, 2025</p>
+      <p>Getting started with Django can be confusing. This post simplifies the key concepts and shows how to start a basic project.</p>
+      <a href="#">Read More</a>
+    </div>
+  </section>
+  
+
+   <footer>
+    <div class="footer">
+        <a href="https://github.com/anushkap15-ux"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.instagram.com/anushkapandey15._/"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/anushka-pandey-3a5711256"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+        <div class="copyright">
+    &copy; Made by Anushka Pandey
+  </div>
+  </footer>
+</body>
+</html>
